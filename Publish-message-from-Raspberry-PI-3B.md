@@ -1,4 +1,13 @@
-== preliminary ==
+== preliminary ==<br>
+The Raspberry 3B+ sub-project consist of:
+1. installation of the MQTT broker
+2. design of the electrical interface between the existing pushbutton and the GPIO input
+3. interrupt routing to read the status of the pushbutton
+4. button debounce
+5. publish the message, under the topic "bell", enriched with the location and the timestamp 
+
+***
+
 
 * Installation of the MTTQ broker<br>
 `$ Sudo pip3 install paho-mqtt`<br>
