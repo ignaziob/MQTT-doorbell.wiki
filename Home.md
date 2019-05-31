@@ -6,7 +6,7 @@ In 7 steps the E2E project:
 3. [Publish message from Raspberry PI 3B+](https://github.com/ignaziob/MQTT-doorbell/wiki/3.-Publish-message-from-Raspberry-PI-3B)
 4. [Interface with external existing pushbutton](https://github.com/ignaziob/MQTT-doorbell/wiki/4.-Interface-with-external-existing-pushbutton)
 5. [Receive MQTT message from ESP8266 Lolin D1](https://github.com/ignaziob/MQTT-doorbell/wiki/5.-Receive-MQTT-message-with-ESP8266-Lolin-D1)
-6. [Generate a notification on your smartphone](https://github.com/ignaziob/MQTT-doorbell/wiki/Generate-a-notification-on-your-smartphone)
+6. [Generate a notification on your smartphone](https://github.com/ignaziob/MQTT-doorbell/wiki/6.-Generate-a-notification-on-your-smartphone)
 
 **Enjoy making !**<br>
 **Enjoy learning !**
